@@ -109,22 +109,6 @@
   object-fit: contain;
 }
 
-.site-footer__brand-placeholder {
-  display: grid;
-  flex: 0 0 4.875rem;
-  width: 4.875rem;
-  height: 4.875rem;
-  place-content: center;
-  border: 1px dashed var(--footer-muted);
-  border-radius: 0.35rem;
-  color: var(--footer-muted);
-  font-size: 0.68rem;
-  font-weight: 700;
-  line-height: 1.3;
-  text-align: center;
-  text-transform: uppercase;
-}
-
 .site-footer__eyebrow {
   margin: 0 0 0.25rem;
   color: var(--footer-link);
