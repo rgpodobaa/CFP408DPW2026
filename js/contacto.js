@@ -15,7 +15,7 @@ if (contactForm instanceof HTMLFormElement) {
     && contactStatus instanceof HTMLElement
     && contactFallback instanceof HTMLAnchorElement
   ) {
-    const recipient = "cfp408@abc.gob.ar";
+    const recipient = "cfp408lomas@gmail.com";
 
     const buildDraft = () => {
       const courseLabel = contactCourse.value || "cursos del CFP N° 408";
