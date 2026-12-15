@@ -4,6 +4,7 @@ if (contactForm instanceof HTMLFormElement) {
   const contactEmail = document.querySelector("#contact-email");
   const contactCourse = document.querySelector("#contact-course");
   const contactMessage = document.querySelector("#contact-message");
+  const contactMailto = document.querySelector("#contact-mailto");
   const contactStatus = document.querySelector("#contact-status");
   const contactFallback = document.querySelector("#contact-fallback");
 
@@ -14,34 +15,72 @@ if (contactForm instanceof HTMLFormElement) {
     && contactStatus instanceof HTMLElement
     && contactFallback instanceof HTMLAnchorElement
   ) {
-    contactForm.addEventListener("submit", (event) => {
-      event.preventDefault();
+    const recipient = "cfp408@abc.gob.ar";
 
-      const subject = `Consulta sobre ${contactCourse.value} - CFP N°408`;
-      const body = [
-        `Correo de contacto: ${contactEmail.value}`,
-        `Curso: ${contactCourse.value}`,
-        "",
-        contactMessage.value,
-      ].join("\n");
-      const composeUrl = new URL("https://mail.google.com/mail/");
-      composeUrl.search = new URLSearchParams({
+    const buildDraft = () => {
+      const courseLabel = contactCourse.value || "cursos del CFP N° 408";
+      const subject = `Consulta sobre ${courseLabel} - CFP N° 408`;
+      const lines = [];
+
+      if (contactEmail.value.trim()) {
+        lines.push(`Correo de contacto: ${contactEmail.value.trim()}`);
+      }
+      if (contactCourse.value) {
+        lines.push(`Curso: ${contactCourse.value}`);
+      }
+      if (lines.length > 0) {
+        lines.push("");
+      }
+      lines.push(contactMessage.value.trim());
+
+      const body = lines.join("\n");
+
+      const gmailUrl = new URL("https://mail.google.com/mail/");
+      gmailUrl.search = new URLSearchParams({
         view: "cm",
         fs: "1",
-        to: "cfp408@abc.gob.ar",
+        to: recipient,
         su: subject,
         body,
       }).toString();
 
-      contactFallback.href = composeUrl.toString();
-      const composeWindow = window.open(composeUrl.toString(), "_blank");
+      const mailtoParams = new URLSearchParams({ subject, body })
+        .toString()
+        .replace(/\+/g, "%20");
+      const mailtoUrl = `mailto:${recipient}?${mailtoParams}`;
+
+      return { gmailUrl: gmailUrl.toString(), mailtoUrl };
+    };
+
+    const syncMailtoHref = () => {
+      if (contactMailto instanceof HTMLAnchorElement) {
+        contactMailto.href = buildDraft().mailtoUrl;
+      }
+    };
+
+    contactForm.addEventListener("input", syncMailtoHref);
+    contactForm.addEventListener("change", syncMailtoHref);
+    syncMailtoHref();
+
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const { gmailUrl, mailtoUrl } = buildDraft();
+      contactFallback.href = gmailUrl;
+      if (contactMailto instanceof HTMLAnchorElement) {
+        contactMailto.href = mailtoUrl;
+      }
+
+      const composeWindow = window.open(gmailUrl, "_blank");
 
       if (composeWindow) {
         composeWindow.opener = null;
-        contactStatus.textContent = "Se abrió un borrador en Gmail. Revisá la consulta y presioná Enviar.";
+        contactStatus.textContent =
+          "Se abrió un borrador en Gmail Web. Si preferís usar otro correo, hacé clic en «Usar app de correo».";
         contactFallback.hidden = true;
       } else {
-        contactStatus.textContent = "El navegador bloqueó la nueva pestaña. Usá este enlace para abrir el borrador.";
+        contactStatus.textContent =
+          "El navegador bloqueó la ventana emergente. Podés abrir Gmail Web con el enlace de abajo o usar «Usar app de correo».";
         contactFallback.hidden = false;
       }
     });

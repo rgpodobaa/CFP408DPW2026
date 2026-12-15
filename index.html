@@ -6,9 +6,18 @@
     <meta name="theme-color" content="#faf7e9" />
     <meta
       name="description"
-      content="Cursos gratuitos de formación profesional con certificación oficial en el CFP N°408."
+      content="Cursos gratuitos de formación profesional con certificación oficial en el CFP N° 408."
     />
-    <title>CFP N°408 | Centro de Formación Profesional</title>
+    <title>CFP N° 408 | Centro de Formación Profesional</title>
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+
+    <!-- Tipografía compartida -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Hojas de estilo modulares -->
     <link rel="stylesheet" href="css/base.css" />
@@ -22,18 +31,17 @@
     <!-- Scripts funcionales -->
     <script src="js/hero-navbar.js" defer></script>
     <script src="js/cursos.js" defer></script>
-    <script src="js/institucional.js" defer></script>
     <script src="js/contacto.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#inicio">Saltar al contenido</a>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
     <!-- =======================================================================
-         1. NAVBAR / NAVEGACIÓN PRINCIPAL (Conservada según lo solicitado)
+         1. NAVBAR / NAVEGACIÓN PRINCIPAL
          ======================================================================= -->
     <header class="site-nav">
-      <a class="site-nav__brand" href="#inicio" aria-label="CFP 408, inicio">
-        <img class="site-nav__brand-mark" src="assets/Imagenes%20Cursos%20y%20Logo/logo.png" alt="" aria-hidden="true" />
+      <a class="site-nav__brand" href="#inicio" aria-label="CFP N° 408, inicio">
+        <img class="site-nav__brand-mark" src="assets/logo.png" alt="" aria-hidden="true" />
         <span class="site-nav__brand-name">Centro de Formación<br />Profesional</span>
       </a>
 
@@ -42,6 +50,7 @@
         <a href="#institucional">Institucional</a>
         <a href="#testimonios">Testimonios</a>
         <a href="#inscripcion">Inscripción</a>
+        <a href="#como-llegar">Contacto</a>
       </nav>
 
       <button
@@ -60,6 +69,7 @@
         <a href="#institucional">Institucional</a>
         <a href="#testimonios">Testimonios</a>
         <a href="#inscripcion">Inscripción</a>
+        <a href="#como-llegar">Contacto</a>
       </nav>
     </header>
 
@@ -78,7 +88,7 @@
         <h1 class="hero__title" id="hero-title">CFP408</h1>
         <p class="hero__subtitle">Formación profesional</p>
         <p class="hero__description">
-          Centro de formación laboral con cursos gratuitos, presenciales y con certificación oficial.
+          Centro de formación profesional con cursos gratuitos, presenciales y con certificación oficial.
           Aprendé herramientas prácticas para aplicar en proyectos reales y abrí tus oportunidades.
         </p>
         <div class="hero__actions">
@@ -100,54 +110,70 @@
           <div class="hero__track">
             <div class="hero__track-group">
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Dise%C3%B1o-G1.jpg" alt="Clase del curso de diseño gráfico" width="1024" height="768" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">01</span><span class="hero__course-title">Diseño Gráfico</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=diseno-grafico-1">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/diseno-grafico-1.jpg" alt="Clase del curso de diseño gráfico" width="1024" height="768" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">01</span><span class="hero__course-title">Diseño Gráfico</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Fotoproducto.jpg" alt="Estudiante fotografiando un producto con su teléfono" width="640" height="960" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">02</span><span class="hero__course-title">Gestión de Redes: Fotografía</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=gestion-redes-fotoproducto">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/fotoproducto.jpg" alt="Estudiante fotografiando un producto con su teléfono" width="640" height="960" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">02</span><span class="hero__course-title">Gestión de Redes: Fotografía</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Video-Redes.jpg" alt="Estudiante editando un video para redes sociales" width="1024" height="768" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">03</span><span class="hero__course-title">Gestión de Redes: Video</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=gestion-redes-video">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/video-redes.jpg" alt="Estudiante editando un video para redes sociales" width="1024" height="768" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">03</span><span class="hero__course-title">Gestión de Redes: Video</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Serigrafia.jpg" alt="Estudiante estampando una prenda con serigrafía" width="1024" height="768" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">04</span><span class="hero__course-title">Serigrafía</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=serigrafia">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/serigrafia.jpg" alt="Estudiante estampando una prenda con serigrafía" width="1024" height="768" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">04</span><span class="hero__course-title">Serigrafía</span></figcaption>
+                  </figure>
+                </a>
               </article>
             </div>
             <div class="hero__track-group" aria-hidden="true">
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Dise%C3%B1o-G1.jpg" alt="Clase del curso de diseño gráfico" width="1024" height="768" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">01</span><span class="hero__course-title">Diseño Gráfico</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=diseno-grafico-1" tabindex="-1">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/diseno-grafico-1.jpg" alt="" width="1024" height="768" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">01</span><span class="hero__course-title">Diseño Gráfico</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Fotoproducto.jpg" alt="Estudiante fotografiando un producto con su teléfono" width="640" height="960" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">02</span><span class="hero__course-title">Gestión de Redes: Fotografía</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=gestion-redes-fotoproducto" tabindex="-1">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/fotoproducto.jpg" alt="" width="640" height="960" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">02</span><span class="hero__course-title">Gestión de Redes: Fotografía</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Video-Redes.jpg" alt="Estudiante editando un video para redes sociales" width="1024" height="768" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">03</span><span class="hero__course-title">Gestión de Redes: Video</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=gestion-redes-video" tabindex="-1">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/video-redes.jpg" alt="" width="1024" height="768" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">03</span><span class="hero__course-title">Gestión de Redes: Video</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Serigrafia.jpg" alt="Estudiante estampando una prenda con serigrafía" width="1024" height="768" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">04</span><span class="hero__course-title">Serigrafía</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=serigrafia" tabindex="-1">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/serigrafia.jpg" alt="" width="1024" height="768" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">04</span><span class="hero__course-title">Serigrafía</span></figcaption>
+                  </figure>
+                </a>
               </article>
             </div>
           </div>
@@ -157,42 +183,54 @@
           <div class="hero__track">
             <div class="hero__track-group">
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/cursos/galeria-habilidades-profesionales.jpg" alt="Personas trabajando juntas en una reunión de equipo" width="1024" height="683" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">05</span><span class="hero__course-title">Habilidades Digitales</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=habilidades-digitales">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/galeria-habilidades-profesionales.jpg" alt="Personas trabajando juntas en una reunión de equipo" width="1024" height="683" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">05</span><span class="hero__course-title">Habilidades Digitales</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Pagina-Web.jpg" alt="Estudiante trabajando en el diseño de una página web" width="1024" height="663" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">06</span><span class="hero__course-title">Diseño de Página Web</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=diseno-web">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/diseno-web.jpg" alt="Estudiante trabajando en el diseño de una página web" width="1024" height="663" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">06</span><span class="hero__course-title">Diseño de Páginas Web</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/cursos/modelado-3d.jpg" alt="Impresoras 3D trabajando en un taller de fabricación digital" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">07</span><span class="hero__course-title">Diseño y Modelado 3D</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="#cursos">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/modelado-3d.jpg" alt="Impresoras 3D trabajando en un taller de fabricación digital" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">07</span><span class="hero__course-title">Diseño y Modelado 3D</span></figcaption>
+                  </figure>
+                </a>
               </article>
             </div>
             <div class="hero__track-group" aria-hidden="true">
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/cursos/galeria-habilidades-profesionales.jpg" alt="Personas trabajando juntas en una reunión de equipo" width="1024" height="683" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">05</span><span class="hero__course-title">Habilidades Digitales</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=habilidades-digitales" tabindex="-1">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/galeria-habilidades-profesionales.jpg" alt="" width="1024" height="683" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">05</span><span class="hero__course-title">Habilidades Digitales</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/Imagenes%20Cursos%20y%20Logo/Pagina-Web.jpg" alt="Estudiante trabajando en el diseño de una página web" width="1024" height="663" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">06</span><span class="hero__course-title">Diseño de Página Web</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="curso.html?id=diseno-web" tabindex="-1">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/diseno-web.jpg" alt="" width="1024" height="663" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">06</span><span class="hero__course-title">Diseño de Páginas Web</span></figcaption>
+                  </figure>
+                </a>
               </article>
               <article class="hero__course-card">
-                <figure class="hero__course-figure">
-                  <img src="assets/cursos/modelado-3d.jpg" alt="Impresoras 3D trabajando en un taller de fabricación digital" />
-                  <figcaption><span class="hero__course-number" aria-hidden="true">07</span><span class="hero__course-title">Diseño y Modelado 3D</span></figcaption>
-                </figure>
+                <a class="hero__course-link" href="#cursos" tabindex="-1">
+                  <figure class="hero__course-figure">
+                    <img src="assets/cursos/modelado-3d.jpg" alt="" />
+                    <figcaption><span class="hero__course-number" aria-hidden="true">07</span><span class="hero__course-title">Diseño y Modelado 3D</span></figcaption>
+                  </figure>
+                </a>
               </article>
             </div>
           </div>
@@ -208,7 +246,7 @@
         <div class="courses__container">
           <header class="courses__intro">
             <p class="courses__eyebrow">Formación profesional</p>
-            <h2 class="courses__title" id="courses-title">Cursos del CFP N°408</h2>
+            <h2 class="courses__title" id="courses-title">Cursos del CFP N° 408</h2>
             <p class="courses__description">
               Explorá propuestas para aprender, crear y desarrollar nuevas habilidades con certificación oficial.
             </p>
@@ -219,15 +257,17 @@
             <article class="course-card" data-course-id="diseno-grafico-1">
               <img
                 class="course-card__image"
-                src="assets/Imagenes%20Cursos%20y%20Logo/Dise%C3%B1o-G1.jpg"
+                src="assets/cursos/diseno-grafico-1.jpg"
                 alt="Estudiantes trabajando en el diseño de una composición gráfica"
                 width="640"
                 height="400"
+                loading="lazy"
+                decoding="async"
               />
               <div class="course-card__content">
                 <h3 class="course-card__title">Diseño gráfico</h3>
                 <p class="course-card__description">
-                  Adquiere los fundamentos del diseño y las habilidades esenciales para crear ilustraciones y gráficos vectoriales utilizando Adobe Illustrator.
+                  Adquirí los fundamentos del diseño y las habilidades esenciales para crear ilustraciones y gráficos vectoriales utilizando Adobe Illustrator.
                 </p>
                 <div class="course-card__actions">
                   <a class="course-card__button course-card__button--detail" href="curso.html?id=diseno-grafico-1">
@@ -245,19 +285,21 @@
               </div>
             </article>
 
-            <!-- Curso 2 (antes 3) -->
+            <!-- Curso 2 -->
             <article class="course-card" data-course-id="gestion-redes-fotoproducto">
               <img
                 class="course-card__image"
-                src="assets/Imagenes%20Cursos%20y%20Logo/Fotoproducto.jpg"
+                src="assets/cursos/fotoproducto.jpg"
                 alt="Estudiante fotografiando un producto con su teléfono"
                 width="640"
                 height="400"
+                loading="lazy"
+                decoding="async"
               />
               <div class="course-card__content">
-                <h3 class="course-card__title">Gestión de redes: fotografía</h3>
+                <h3 class="course-card__title">Gestión de redes: Fotografía</h3>
                 <p class="course-card__description">
-                  Domina la gestión de redes sociales como Instagram y perfecciona técnicas para tomar fotografías de productos atractivas y de alta calidad.
+                  Dominá la gestión de redes sociales como Instagram y perfeccioná técnicas para tomar fotografías de productos atractivas y de alta calidad.
                 </p>
                 <div class="course-card__actions">
                   <a class="course-card__button course-card__button--detail" href="curso.html?id=gestion-redes-fotoproducto">
@@ -267,7 +309,7 @@
                     class="course-card__button"
                     href="#inscripcion"
                     data-course-registration
-                    aria-label="Inscribirme en Gestión de redes: fotografía"
+                    aria-label="Inscribirme en Gestión de redes: Fotografía"
                   >
                     Inscribirme
                   </a>
@@ -275,14 +317,16 @@
               </div>
             </article>
 
-            <!-- Curso 3 (antes 4) -->
+            <!-- Curso 3 -->
             <article class="course-card" data-course-id="serigrafia">
               <img
                 class="course-card__image"
-                src="assets/Imagenes%20Cursos%20y%20Logo/Serigrafia.jpg"
+                src="assets/cursos/serigrafia.jpg"
                 alt="Estudiante estampando una prenda con serigrafía"
                 width="640"
                 height="400"
+                loading="lazy"
+                decoding="async"
               />
               <div class="course-card__content">
                 <h3 class="course-card__title">Serigrafía</h3>
@@ -305,7 +349,7 @@
               </div>
             </article>
 
-            <!-- Curso 4 (antes 5) -->
+            <!-- Curso 4 -->
             <article class="course-card" data-course-id="habilidades-digitales">
               <img
                 class="course-card__image"
@@ -313,11 +357,13 @@
                 alt="Espacio de trabajo con computadora de escritorio y cuaderno de notas"
                 width="640"
                 height="400"
+                loading="lazy"
+                decoding="async"
               />
               <div class="course-card__content">
                 <h3 class="course-card__title">Habilidades digitales</h3>
                 <p class="course-card__description">
-                  Conocé como funciona una computadora y perfeccioná tus habilidades en software de Ofimática.
+                  Conocé cómo funciona una computadora y perfeccioná tus habilidades en software de ofimática.
                 </p>
                 <div class="course-card__actions">
                   <a class="course-card__button course-card__button--detail" href="curso.html?id=habilidades-digitales">
@@ -335,7 +381,7 @@
               </div>
             </article>
 
-            <!-- Curso 5 (antes 6) -->
+            <!-- Curso 5 -->
             <article class="course-card" data-course-id="modelado-3d" data-available="false">
               <figure class="course-card__media">
                 <img
@@ -344,8 +390,10 @@
                   alt="Impresoras 3D trabajando en un taller de fabricación digital"
                   width="640"
                   height="400"
+                  loading="lazy"
+                  decoding="async"
                 />
-                <span class="course-card__image-status" aria-hidden="true">
+                <span class="course-card__image-status">
                   Curso no disponible actualmente
                 </span>
               </figure>
@@ -364,25 +412,27 @@
                     aria-label="Inscribirme en Diseño y modelado 3D"
                     aria-disabled="true"
                   >
-                    Inscripción no disponible
+                    No disponible
                   </a>
                 </div>
               </div>
             </article>
 
-            <!-- Curso 6 (antes 7) -->
+            <!-- Curso 6 -->
             <article class="course-card" data-course-id="gestion-redes-video">
               <img
                 class="course-card__image"
-                src="assets/Imagenes%20Cursos%20y%20Logo/Video-Redes.jpg"
+                src="assets/cursos/video-redes.jpg"
                 alt="Estudiante editando un video para redes sociales"
                 width="640"
                 height="400"
+                loading="lazy"
+                decoding="async"
               />
               <div class="course-card__content">
-                <h3 class="course-card__title">Gestión de redes: video</h3>
+                <h3 class="course-card__title">Gestión de redes: Video</h3>
                 <p class="course-card__description">
-                  Concéntrate en el contenido audiovisual, aprendiendo a editar y crear videos cautivadores usando el software profesional Premiere Pro.
+                  Concentrate en el contenido audiovisual, aprendiendo a editar y crear videos cautivadores usando el software profesional Premiere Pro.
                 </p>
                 <div class="course-card__actions">
                   <a class="course-card__button course-card__button--detail" href="curso.html?id=gestion-redes-video">
@@ -392,7 +442,7 @@
                     class="course-card__button"
                     href="#inscripcion"
                     data-course-registration
-                    aria-label="Inscribirme en Gestión de redes: video"
+                    aria-label="Inscribirme en Gestión de redes: Video"
                   >
                     Inscribirme
                   </a>
@@ -400,19 +450,21 @@
               </div>
             </article>
 
-            <!-- Curso 7 (antes 8) -->
+            <!-- Curso 7 -->
             <article class="course-card" data-course-id="diseno-web">
               <img
                 class="course-card__image"
-                src="assets/Imagenes%20Cursos%20y%20Logo/Pagina-Web.jpg"
+                src="assets/cursos/diseno-web.jpg"
                 alt="Estudiante trabajando en el diseño de una página web"
                 width="640"
                 height="400"
+                loading="lazy"
+                decoding="async"
               />
               <div class="course-card__content">
                 <h3 class="course-card__title">Diseño de páginas web</h3>
                 <p class="course-card__description">
-                  Aprende a crear estructuras web y darles estilo profesional usando HTML y CSS para construir sitios funcionales.
+                  Aprendé a crear estructuras web y darles estilo profesional usando HTML y CSS para construir sitios funcionales.
                 </p>
                 <div class="course-card__actions">
                   <a class="course-card__button course-card__button--detail" href="curso.html?id=diseno-web">
@@ -440,7 +492,7 @@
         <div class="institutional__container">
           <header class="institutional__header">
             <p class="institutional__eyebrow">Sección institucional</p>
-            <h2 class="institutional__title" id="institutional-title">Conocé al equipo del CFP 408</h2>
+            <h2 class="institutional__title" id="institutional-title">Conocé al equipo del CFP N° 408</h2>
           </header>
 
           <!-- Equipo Directivo -->
@@ -449,7 +501,7 @@
               <div class="institutional__photo-placeholder">
                 <img
                   class="institutional__leadership-photo"
-                  src="assets/imagenes%20profe/Eva.jpg"
+                  src="assets/docentes/eva.jpg"
                   alt="María Eva Amichetti, directora"
                   width="500"
                   height="350"
@@ -459,7 +511,7 @@
               </div>
               <div class="institutional__card-content">
                 <h3 class="institutional__name">María Eva Amichetti</h3>
-                <button class="institutional__role" type="button" disabled>Directora</button>
+                <span class="institutional__role">Directora</span>
                 <p class="institutional__bio">
                   Diseñadora Gráfica (UNLa) y Técnica en Comunicación publicitaria (Nueva Escuela). Creadora del estudio de Diseño y Redes MONCOMUNICA.
                 </p>
@@ -470,7 +522,7 @@
               <div class="institutional__photo-placeholder">
                 <img
                   class="institutional__leadership-photo"
-                  src="assets/imagenes%20profe/Nazarena.jpg"
+                  src="assets/docentes/nazarena.jpg"
                   alt="Nazarena Jara Berón, secretaria"
                   width="500"
                   height="350"
@@ -480,7 +532,7 @@
               </div>
               <div class="institutional__card-content">
                 <h3 class="institutional__name">Nazarena Jara Berón</h3>
-                <button class="institutional__role" type="button" disabled>Secretaria</button>
+                <span class="institutional__role">Secretaria</span>
                 <p class="institutional__bio">
                   Licenciada y Profesora de Sociología (UBA). Especialista en Planificación y Gestión de Políticas Sociales.
                 </p>
@@ -495,7 +547,7 @@
               <article class="institutional__card">
                 <img
                   class="institutional__faculty-photo"
-                  src="assets/imagenes%20profe/Rodrigo.jpg"
+                  src="assets/docentes/rodrigo.jpg"
                   alt="Rodrigo Podoba, docente"
                   width="500"
                   height="350"
@@ -504,14 +556,18 @@
                 />
                 <div class="institutional__card-content">
                   <h4 class="institutional__name">Rodrigo Podoba</h4>
-                  <button class="institutional__role" type="button" disabled>Docente</button>
+                  <span class="institutional__role">Docente</span>
+                  <p class="institutional__courses-links">
+                    <a href="curso.html?id=diseno-web">Diseño de páginas web</a>
+                    <a href="curso.html?id=habilidades-digitales">Habilidades digitales</a>
+                  </p>
                 </div>
               </article>
 
               <article class="institutional__card">
                 <img
                   class="institutional__faculty-photo"
-                  src="assets/imagenes%20profe/daiana.jpg"
+                  src="assets/docentes/daiana.jpg"
                   alt="Daiana Cabello, docente"
                   width="500"
                   height="350"
@@ -520,14 +576,17 @@
                 />
                 <div class="institutional__card-content">
                   <h4 class="institutional__name">Daiana Cabello</h4>
-                  <button class="institutional__role" type="button" disabled>Docente</button>
+                  <span class="institutional__role">Docente</span>
+                  <p class="institutional__courses-links">
+                    <a href="curso.html?id=gestion-redes-fotoproducto">Gestión de redes: Fotografía</a>
+                  </p>
                 </div>
               </article>
 
               <article class="institutional__card">
                 <img
                   class="institutional__faculty-photo"
-                  src="assets/imagenes%20profe/Macarena.jpg"
+                  src="assets/docentes/macarena.jpg"
                   alt="Macarena Moyano, docente"
                   width="500"
                   height="350"
@@ -536,14 +595,17 @@
                 />
                 <div class="institutional__card-content">
                   <h4 class="institutional__name">Macarena Moyano</h4>
-                  <button class="institutional__role" type="button" disabled>Docente</button>
+                  <span class="institutional__role">Docente</span>
+                  <p class="institutional__courses-links">
+                    <a href="curso.html?id=gestion-redes-video">Gestión de redes: Video</a>
+                  </p>
                 </div>
               </article>
 
               <article class="institutional__card">
                 <img
                   class="institutional__faculty-photo"
-                  src="assets/imagenes%20profe/Laura.jpg"
+                  src="assets/docentes/laura.jpg"
                   alt="Laura Piriz, docente"
                   width="500"
                   height="350"
@@ -552,14 +614,17 @@
                 />
                 <div class="institutional__card-content">
                   <h4 class="institutional__name">Laura Piriz</h4>
-                  <button class="institutional__role" type="button" disabled>Docente</button>
+                  <span class="institutional__role">Docente</span>
+                  <p class="institutional__courses-links">
+                    <a href="curso.html?id=diseno-grafico-1">Diseño gráfico</a>
+                  </p>
                 </div>
               </article>
 
               <article class="institutional__card">
                 <img
                   class="institutional__faculty-photo"
-                  src="assets/imagenes%20profe/Sabrina.jpg"
+                  src="assets/docentes/sabrina.jpg"
                   alt="Sabrina Lara, docente"
                   width="500"
                   height="350"
@@ -568,7 +633,10 @@
                 />
                 <div class="institutional__card-content">
                   <h4 class="institutional__name">Sabrina Lara</h4>
-                  <button class="institutional__role" type="button" disabled>Docente</button>
+                  <span class="institutional__role">Docente</span>
+                  <p class="institutional__courses-links">
+                    <a href="curso.html?id=serigrafia">Serigrafía</a>
+                  </p>
                 </div>
               </article>
             </div>
@@ -590,7 +658,7 @@
                   el diseño y la tecnología.
                 </p>
                 <p>
-                  Desde el CFP 408 acompañamos a las personas en su desarrollo personal y laboral, promoviendo la
+                  Desde el CFP N° 408 acompañamos a las personas en su desarrollo personal y laboral, promoviendo la
                   creatividad, la innovación y la igualdad de oportunidades como pilares de una educación accesible y
                   transformadora.
                 </p>
@@ -636,7 +704,7 @@
             <article class="testimonial-card">
               <span class="quote-mark" aria-hidden="true">“</span>
               <blockquote>
-                <p>El CFP 408 me brindó herramientas prácticas desde el primer día. Pude aplicar lo aprendido inmediatamente en mi trabajo independiente.</p>
+                <p>El CFP N° 408 me brindó herramientas prácticas desde el primer día. Pude aplicar lo aprendido inmediatamente en mi trabajo independiente.</p>
               </blockquote>
               <div class="testimonial-credit">
                 <p class="person-name">Estudiante egresado/a</p>
@@ -685,29 +753,29 @@
             <li class="step-card">
               <span class="step-number" aria-hidden="true">01</span>
               <div>
-                <h3>Abrí tu correo</h3>
-                <p>Iniciá un mensaje nuevo desde tu cuenta personal de correo electrónico.</p>
+                <h3>Mirá la oferta en Instagram</h3>
+                <p>El centro publica en historias y publicaciones de Instagram la oferta de cursos disponibles.</p>
               </div>
             </li>
             <li class="step-card">
               <span class="step-number" aria-hidden="true">02</span>
               <div>
-                <h3>Completá tus datos</h3>
-                <p>En el asunto indicá el curso de tu interés. En el cuerpo escribí tu nombre completo, DNI y teléfono.</p>
+                <h3>Enviá un correo electrónico</h3>
+                <p>Escribí a <a href="mailto:cfp408@abc.gob.ar">cfp408@abc.gob.ar</a> indicando el curso de tu interés.</p>
               </div>
             </li>
             <li class="step-card">
               <span class="step-number" aria-hidden="true">03</span>
               <div>
-                <h3>Enviá la solicitud</h3>
-                <p>Enviá el mensaje a nuestro correo institucional para registrar tu interés.</p>
+                <h3>Recibí el formulario</h3>
+                <p>El equipo del CFP N° 408 te responderá el correo con un formulario para completar.</p>
               </div>
             </li>
             <li class="step-card">
               <span class="step-number" aria-hidden="true">04</span>
               <div>
-                <h3>Confirmación</h3>
-                <p>El equipo del CFP te responderá informando la disponibilidad de vacantes y requisitos de ingreso.</p>
+                <h3>Completá tus datos</h3>
+                <p>Enviá el formulario completo para registrar tu inscripción y confirmar tu vacante.</p>
               </div>
             </li>
           </ol>
@@ -743,7 +811,10 @@
               <form id="contact-form" class="contact-form" action="mailto:cfp408@abc.gob.ar" method="post" enctype="text/plain">
                 <div class="contact-form__heading">
                   <h3 class="contact-form__title">Envianos tu consulta</h3>
-                  <p class="contact-form__subtitle">Completá tus datos y te responderemos a la brevedad.</p>
+                  <p class="contact-form__subtitle">
+                    Completá tus datos y te responderemos a la brevedad. También podés escribirnos directo a
+                    <a class="contact-form__email-link" href="mailto:cfp408@abc.gob.ar">cfp408@abc.gob.ar</a>.
+                  </p>
                 </div>
 
                 <div class="contact-form__field">
@@ -762,13 +833,13 @@
                   <label for="contact-course">Curso de tu interés</label>
                   <select id="contact-course" name="curso" required>
                     <option value="" selected disabled>Seleccioná un curso</option>
-                    <option>Diseño Gráfico</option>
-                    <option>Gestión de redes: Fotografía</option>
-                    <option>Serigrafía</option>
-                    <option>Habilidades digitales</option>
-                    <option>Diseño y modelado 3D</option>
-                    <option>Gestión de redes: Video</option>
-                    <option>Diseño de páginas web</option>
+                    <option data-course-id="diseno-grafico-1" value="Diseño gráfico">Diseño gráfico</option>
+                    <option data-course-id="gestion-redes-fotoproducto" value="Gestión de redes: Fotografía">Gestión de redes: Fotografía</option>
+                    <option data-course-id="serigrafia" value="Serigrafía">Serigrafía</option>
+                    <option data-course-id="habilidades-digitales" value="Habilidades digitales">Habilidades digitales</option>
+                    <option data-course-id="modelado-3d" value="Diseño y modelado 3D" disabled>Diseño y modelado 3D (No disponible actualmente)</option>
+                    <option data-course-id="gestion-redes-video" value="Gestión de redes: Video">Gestión de redes: Video</option>
+                    <option data-course-id="diseno-web" value="Diseño de páginas web">Diseño de páginas web</option>
                   </select>
                 </div>
 
@@ -785,7 +856,14 @@
                 </div>
 
                 <div class="contact-form__submit">
-                  <button class="contact-form__button" type="submit">Enviar consulta</button>
+                  <button class="contact-form__button" type="submit">Enviar con Gmail Web</button>
+                  <a
+                    id="contact-mailto"
+                    class="contact-form__mailto"
+                    href="mailto:cfp408@abc.gob.ar?subject=Consulta%20-%20CFP%20N%C2%B0%20408"
+                  >
+                    Usar app de correo
+                  </a>
                 </div>
 
                 <p id="contact-status" class="contact-form__status" role="status" aria-live="polite"></p>
@@ -797,7 +875,7 @@
                   rel="noopener noreferrer"
                   hidden
                 >
-                  Abrir el borrador de consulta
+                  Abrir borrador en Gmail Web
                 </a>
               </form>
             </div>
@@ -891,72 +969,40 @@
          7. FOOTER / PIE DE PÁGINA
          ======================================================================= -->
     <footer class="site-footer">
-      <svg class="site-footer__wave" viewBox="0 0 520 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path fill="#E6007E" d="M0 80C45 68 93 38 151 43c48 4 69 30 119 28 51-2 77-37 130-49 43-10 82-2 120 12v46H0V80Z"/>
-      </svg>
-      <svg class="site-footer__wave site-footer__wave--small" viewBox="0 0 520 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path fill="#E6007E" fill-opacity=".72" d="M0 80V43C52 20 104 18 155 31c28 7 52 18 82 20-40 7-79 7-119-2C72 40 37 51 0 80Z"/>
-        <path fill="#00AEEF" fill-opacity=".75" d="M0 59V42c39-16 76-17 112-8 19 5 38 13 59 17-28 3-56 1-84-5C53 38 26 45 0 59Z"/>
-      </svg>
-
       <div class="site-footer__container">
         <div class="site-footer__main">
           <section class="site-footer__institution" aria-labelledby="site-footer-title">
-            <div class="site-footer__brand">
-              <img class="site-footer__brand-mark" src="assets/Imagenes%20Cursos%20y%20Logo/logo.png" alt="" aria-hidden="true" />
-              <div>
-                <p class="site-footer__eyebrow">Formación profesional</p>
-                <h2 class="site-footer__title" id="site-footer-title">
-                  Centro de Formación Profesional N°408
-                </h2>
-              </div>
-            </div>
+            <h2 class="site-footer__title" id="site-footer-title">
+              Centro de Formación Profesional N° 408
+            </h2>
             <address class="site-footer__contact">
-              <p><strong>Sede</strong><span>Lomas de Zamora</span></p>
-              <p class="site-footer__address">
-                <strong>Dirección</strong>
-                <span>Julio Fonrouge 326, Lomas de Zamora</span>
-              </p>
-              <p><strong>Cursos</strong><span>Gratuitos · certificación oficial</span></p>
-              <p><strong>Contacto</strong><a href="mailto:cfp408@abc.gob.ar">cfp408@abc.gob.ar</a></p>
+              <p>Julio Fonrouge 326, Lomas de Zamora</p>
+              <p><a href="mailto:cfp408@abc.gob.ar">cfp408@abc.gob.ar</a></p>
             </address>
           </section>
 
           <nav class="site-footer__navigation" aria-labelledby="site-footer-navigation-title">
             <h2 class="site-footer__heading" id="site-footer-navigation-title">Navegación</h2>
             <ul class="site-footer__link-list">
-              <li><a href="#cursos">Cursos disponibles</a></li>
-              <li><a href="#institucional">Equipo institucional</a></li>
-              <li><a href="#testimonios">Testimonios de egresados</a></li>
-              <li><a href="#inscripcion">Proceso de inscripción</a></li>
-              <li><a href="#como-llegar">Cómo llegar y contacto</a></li>
+              <li><a href="#cursos">Cursos</a></li>
+              <li><a href="#institucional">Institucional</a></li>
+              <li><a href="#testimonios">Testimonios</a></li>
+              <li><a href="#inscripcion">Inscripción</a></li>
+              <li><a href="#como-llegar">Contacto</a></li>
             </ul>
           </nav>
 
           <section class="site-footer__social" aria-labelledby="site-footer-social-title">
-            <h2 class="site-footer__heading" id="site-footer-social-title">Encontranos en redes</h2>
+            <h2 class="site-footer__heading" id="site-footer-social-title">Redes</h2>
             <ul class="site-footer__social-list">
               <li>
-                <a
-                  class="site-footer__social-link"
-                  href="https://www.facebook.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Abrir Facebook del CFP 408"
-                >
-                  <svg class="site-footer__social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                    <path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/>
-                  </svg>
-                  <span>Facebook</span>
-                </a>
-              </li>
-              <li>
+                <!-- TODO: reemplazar con URL oficial de Instagram del CFP N° 408 -->
                 <a
                   class="site-footer__social-link"
                   href="https://www.instagram.com/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Abrir Instagram del CFP 408"
+                  aria-label="Abrir Instagram del CFP N° 408"
                 >
                   <svg class="site-footer__social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                     <rect x="3.5" y="3.5" width="17" height="17" rx="5"/>
@@ -966,8 +1012,50 @@
                   <span>Instagram</span>
                 </a>
               </li>
+              <li>
+                <!-- TODO: reemplazar con URL oficial de Facebook del CFP N° 408 -->
+                <a
+                  class="site-footer__social-link"
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Abrir Facebook del CFP N° 408"
+                >
+                  <svg class="site-footer__social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/>
+                  </svg>
+                  <span>Facebook</span>
+                </a>
+              </li>
             </ul>
           </section>
+        </div>
+
+        <div class="site-footer__bottom">
+          <div class="site-footer__logos">
+            <img
+              class="site-footer__logo"
+              src="assets/logo.png"
+              alt="Logo del Centro de Formación Profesional N° 408"
+              width="120"
+              height="120"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="site-footer__logo-divider" aria-hidden="true"></span>
+            <img
+              class="site-footer__logo site-footer__logo--fgb"
+              src="assets/logo-fgb.svg"
+              alt="Logo de la Federación Gráfica Bonaerense"
+              width="120"
+              height="48"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <p class="site-footer__credits">
+            Centro de Formación Profesional N° 408 · Federación Gráfica Bonaerense
+          </p>
         </div>
       </div>
     </footer>

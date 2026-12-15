@@ -1,7 +1,7 @@
 ﻿const courses = {
   "diseno-web": {
-    name: "Diseño de página web",
-    image: "assets/Imagenes%20Cursos%20y%20Logo/Pagina-Web.jpg",
+    name: "Diseño de páginas web",
+    image: "assets/cursos/diseno-web.jpg",
     description:
       "Formación para iniciarte en el diseño y desarrollo de páginas web.",
     learning:
@@ -12,10 +12,11 @@
     teacher: "Rodrigo Podoba",
     teacherDescription:
       "Profesor de matemática e informática con experiencia en diseño web y lenguajes de programación como JavaScript y Python. Estudiante de la tecnicatura en programación en la Universidad Nacional Guillermo Brown.",
+    available: true,
   },
   "gestion-redes-fotoproducto": {
-    name: "Gestión de redes: Fotoproducto",
-    image: "assets/Imagenes%20Cursos%20y%20Logo/Fotoproducto.jpg",
+    name: "Gestión de redes: Fotografía",
+    image: "assets/cursos/fotoproducto.jpg",
     description:
       "Curso orientado a incorporar la fotografía de productos como recurso para comunicar en redes sociales.",
     learning:
@@ -26,10 +27,11 @@
     teacher: "Daiana Cabello",
     teacherDescription:
       "Fotógrafa Profesional y Directora de arte en Publicidad. Especializada en fotografía de producto en estudio y en gestión de redes sociales para emprendedores. Formación complementaria en Community Management y producción de contenido digital.",
+    available: true,
   },
   "gestion-redes-video": {
     name: "Gestión de redes: Video",
-    image: "assets/Imagenes%20Cursos%20y%20Logo/Video-Redes.jpg",
+    image: "assets/cursos/video-redes.jpg",
     description:
       "Curso orientado a la producción de contenidos en video para comunicar en redes sociales.",
     learning:
@@ -40,10 +42,11 @@
     teacher: "Macarena Moyano",
     teacherDescription:
       "Diseñadora de Imagen y Sonido (UBA) y docente. Dirijo una productora audiovisual especializada en contenido para redes sociales, enfocada en fotografía y video de producto.",
+    available: true,
   },
   "diseno-grafico-1": {
     name: "Diseño gráfico",
-    image: "assets/Imagenes%20Cursos%20y%20Logo/Dise%C3%B1o-G1.jpg",
+    image: "assets/cursos/diseno-grafico-1.jpg",
     description:
       "Una introducción al diseño gráfico y a la creación de piezas visuales.",
     learning:
@@ -54,10 +57,11 @@
     teacher: "Laura Piriz",
     teacherDescription:
       "Diseñadora Gráfica y profesora de Artes Visuales con orientación en Pintura. Experiencia en administración digital, maquetación editorial y fotografía. Actualmente cursando segunda orientación en Escultura.",
+    available: true,
   },
   "diseno-grafico": {
     name: "Diseño gráfico",
-    image: "assets/Imagenes%20Cursos%20y%20Logo/Dise%C3%B1o-G2.jpg",
+    image: "assets/cursos/diseno-grafico-2.jpg",
     description:
       "Una introducción al diseño gráfico y a la creación de piezas visuales.",
     learning:
@@ -68,6 +72,7 @@
     teacher: "Laura Piriz",
     teacherDescription:
       "Diseñadora Gráfica y profesora de Artes Visuales con orientación en Pintura. Experiencia en administración digital, maquetación editorial y fotografía. Actualmente cursando segunda orientación en Escultura.",
+    available: true,
   },
   "habilidades-digitales": {
     name: "Habilidades digitales",
@@ -82,10 +87,11 @@
     teacher: "Rodrigo Podoba",
     teacherDescription:
       "Profesor de matemática e informática con experiencia en diseño web y lenguajes de programación como JavaScript y Python. Estudiante de la tecnicatura en programación en la Universidad Nacional Guillermo Brown.",
+    available: true,
   },
   serigrafia: {
     name: "Serigrafía",
-    image: "assets/Imagenes%20Cursos%20y%20Logo/Serigrafia.jpg",
+    image: "assets/cursos/serigrafia.jpg",
     description:
       "Formación introductoria en serigrafía como técnica de impresión y reproducción gráfica.",
     learning:
@@ -96,6 +102,7 @@
     teacher: "Sabrina Lara",
     teacherDescription:
       "Profesora de Artes Visuales con orientación en Grabado y Arte Impreso recibida de la Universidad Nacional de Arte (UNA). Me dedico hace más de veinte años a la serigrafía y la educación, especialmente a la enseñanza de artes a niños, adolescentes y adultos en distintos ámbitos.",
+    available: true,
   },
   "modelado-3d": {
     name: "Diseño y modelado 3D",
@@ -109,15 +116,16 @@
     teacher: null,
     teacherDescription:
       "La información del equipo docente se publicará próximamente.",
+    available: false,
   },
 };
 
 const teacherPhotos = {
-  "Rodrigo Podoba": "assets/imagenes%20profe/Rodrigo.jpg",
-  "Daiana Cabello": "assets/imagenes%20profe/daiana.jpg",
-  "Macarena Moyano": "assets/imagenes%20profe/Macarena.jpg",
-  "Laura Piriz": "assets/imagenes%20profe/Laura.jpg",
-  "Sabrina Lara": "assets/imagenes%20profe/Sabrina.jpg",
+  "Rodrigo Podoba": "assets/docentes/rodrigo.jpg",
+  "Daiana Cabello": "assets/docentes/daiana.jpg",
+  "Macarena Moyano": "assets/docentes/macarena.jpg",
+  "Laura Piriz": "assets/docentes/laura.jpg",
+  "Sabrina Lara": "assets/docentes/sabrina.jpg",
 };
 
 const factIcons = {
@@ -153,7 +161,7 @@ const createFactIcon = (name) => {
   icon.setAttribute("aria-hidden", "true");
   icon.setAttribute("focusable", "false");
   const path = document.createElementNS(namespace, "path");
-  path.setAttribute("d", factIcons[name]);
+  path.setAttribute("d", factIcons[name] || "");
   icon.append(path);
   return icon;
 };
@@ -161,7 +169,7 @@ const createFactIcon = (name) => {
 const createToolIcon = (name) => {
   const namespace = "http://www.w3.org/2000/svg";
   const icon = document.createElementNS(namespace, "svg");
-  const mark = toolIconMarks[name];
+  const mark = toolIconMarks[name] || { label: name.slice(0, 2).toUpperCase() };
   icon.setAttribute("viewBox", "0 0 24 24");
   icon.setAttribute("aria-hidden", "true");
   icon.setAttribute("focusable", "false");
@@ -239,13 +247,40 @@ const content = document.querySelector("#course-content");
 const notFound = document.querySelector("#course-not-found");
 
 if (course && content && notFound) {
-  document.title = `${course.name} | CFP N°408`;
+  document.title = `${course.name} | CFP N° 408`;
   document.querySelector("#course-title").textContent = course.name;
   document.querySelector("#course-description").textContent =
     course.description;
   const courseImage = document.querySelector("#course-image");
   courseImage.src = course.image;
   courseImage.alt = `Imagen del curso ${course.name}`;
+  courseImage.hidden = false;
+
+  const unavailableNotice = document.querySelector("#course-unavailable-notice");
+  const heroCta = document.querySelector("#course-hero-cta");
+  const bottomCta = document.querySelector("#course-bottom-cta");
+  const bottomCtaLink = document.querySelector("#course-bottom-cta-link");
+
+  if (course.available === false) {
+    if (unavailableNotice) {
+      unavailableNotice.hidden = false;
+    }
+    if (heroCta) {
+      heroCta.hidden = true;
+    }
+    if (bottomCta) {
+      bottomCta.hidden = true;
+    }
+  } else {
+    const inscriptionTarget = `index.html?curso=${encodeURIComponent(courseId)}#inscripcion`;
+    if (heroCta) {
+      heroCta.href = inscriptionTarget;
+    }
+    if (bottomCtaLink) {
+      bottomCtaLink.href = inscriptionTarget;
+    }
+  }
+
   document.querySelector("#course-learning").textContent = course.learning;
   const toolsList = document.querySelector("#course-tools");
   const toolsEmpty = document.querySelector("#course-tools-empty");

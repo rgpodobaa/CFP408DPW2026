@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CFP N°408 — Estilos Base y Variables Globales
+   CFP N° 408 — Estilos Base y Variables Globales
    Fuente de verdad compartida para todo el sitio
    ========================================================================== */
 
@@ -17,8 +17,13 @@
   --color-border: #E3E5E8;
   --color-page-canvas: #faf7e9;
 
+  /* Radios compartidos */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+
   /* Tipografía */
-  --font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-family-base: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   --line-height-base: 1.6;
 }
 
@@ -42,6 +47,12 @@ body {
   color: var(--color-text);
   background-color: var(--color-bg-main);
   -webkit-font-smoothing: antialiased;
+}
+
+/* Compensación del navbar sticky al navegar por anclas */
+section[id],
+#contacto {
+  scroll-margin-top: 5.5rem;
 }
 
 /* Enlaces base */
@@ -70,7 +81,7 @@ textarea:focus-visible {
   background: var(--color-primary);
   color: #FFFFFF;
   font-weight: 700;
-  border-radius: 4px;
+  border-radius: var(--radius-sm);
   transform: translateY(-200%);
   transition: transform 160ms ease;
 }

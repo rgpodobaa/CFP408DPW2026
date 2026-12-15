@@ -1,13 +1,6 @@
 /* ==========================================================================
-   CFP N°408 — Secciones: Testimonios e Inscripción
-   Integración del trabajo del equipo de Testimonios/Inscripción
+   CFP N° 408 — Secciones: Testimonios e Inscripción
    ========================================================================== */
-
-/* Estilos de sección compartidos para este bloque */
-.section-testimonials-enrollment {
-  --color-border: #E3E5E8;
-  --color-text-muted: #595959;
-}
 
 .section-heading {
   display: flex;
@@ -24,15 +17,6 @@
   letter-spacing: -0.04em;
   line-height: 1.15;
   color: var(--color-text);
-}
-
-.sample-note,
-.section-lead {
-  max-width: 380px;
-  margin: 0;
-  color: var(--color-text-muted);
-  font-size: 0.9rem;
-  line-height: 1.6;
 }
 
 .section-eyebrow {
@@ -79,7 +63,7 @@
   flex-direction: column;
   padding: 1.5rem;
   border: 1px solid var(--color-border);
-  border-radius: 12px;
+  border-radius: var(--radius-md, 12px);
   background: var(--color-bg-main);
   box-shadow: 0 0.4rem 1.2rem rgb(26 26 26 / 4%);
 }
@@ -147,7 +131,7 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
-  margin: 0 0 2rem;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
@@ -158,7 +142,7 @@
   gap: 1rem;
   padding: 1.4rem;
   border: 1px solid var(--color-border);
-  border-radius: 12px;
+  border-radius: var(--radius-md, 12px);
   background: var(--color-bg-main);
   box-shadow: 0 0.3rem 1rem rgb(26 26 26 / 4%);
 }
@@ -189,54 +173,11 @@
   line-height: 1.6;
 }
 
-/* Llamada a la acción / CTA de inscripción */
-.enrollment-cta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-  padding: 1.75rem 2rem;
-  border: 1px solid var(--color-border);
-  border-left: 0.35rem solid var(--color-primary);
-  border-radius: 12px;
-  background: var(--color-bg-main);
-  box-shadow: 0 0.5rem 1.5rem rgb(26 26 26 / 6%);
-}
-
-.enrollment-cta h3 {
-  margin: 0 0 0.4rem;
-  font-size: 1.2rem;
-  color: var(--color-text);
-}
-
-.enrollment-cta p {
-  margin: 0;
-  color: var(--color-text-muted);
-  font-size: 0.92rem;
-  line-height: 1.6;
-}
-
-.btn-primary {
-  display: inline-flex;
-  min-height: 48px;
-  align-items: center;
-  justify-content: center;
-  padding: 0.75rem 1.5rem;
-  border: 2px solid var(--color-primary);
-  border-radius: 8px;
-  background: var(--color-primary);
-  color: #FFFFFF !important;
+.step-card a {
+  color: var(--color-primary);
   font-weight: 700;
-  font-size: 0.95rem;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
-}
-
-.btn-primary:hover {
-  background: var(--color-text);
-  border-color: var(--color-text);
-  transform: translateY(-2px);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 /* Responsividad */
@@ -264,15 +205,5 @@
 
   .testimonial-card {
     min-height: auto;
-  }
-
-  .enrollment-cta {
-    align-items: stretch;
-    flex-direction: column;
-    padding: 1.25rem;
-  }
-
-  .btn-primary {
-    width: 100%;
   }
 }

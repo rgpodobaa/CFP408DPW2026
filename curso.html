@@ -3,8 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Conocé los detalles de los cursos del Centro de Formación Profesional N°408.">
-    <title>Detalles del curso | CFP N°408</title>
+    <meta name="description" content="Conocé los detalles de los cursos del Centro de Formación Profesional N° 408.">
+    <title>Detalles del curso | CFP N° 408</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/hero-navbar.css">
     <link rel="stylesheet" href="css/footer.css">
@@ -16,8 +20,8 @@
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
     <header class="site-nav">
-      <a class="site-nav__brand" href="index.html#inicio" aria-label="CFP 408, inicio">
-        <img class="site-nav__brand-mark" src="assets/Imagenes%20Cursos%20y%20Logo/logo.png" alt="" aria-hidden="true">
+      <a class="site-nav__brand" href="index.html#inicio" aria-label="CFP N° 408, inicio">
+        <img class="site-nav__brand-mark" src="assets/logo.png" alt="" aria-hidden="true">
         <span class="site-nav__brand-name">Centro de Formación<br>Profesional</span>
       </a>
       <nav class="site-nav__desktop" aria-label="Navegación principal">
@@ -25,6 +29,7 @@
         <a href="index.html#institucional">Institucional</a>
         <a href="index.html#testimonios">Testimonios</a>
         <a href="index.html#inscripcion">Inscripción</a>
+        <a href="index.html#como-llegar">Contacto</a>
       </nav>
       <button
         class="site-nav__toggle"
@@ -41,20 +46,24 @@
         <a href="index.html#institucional">Institucional</a>
         <a href="index.html#testimonios">Testimonios</a>
         <a href="index.html#inscripcion">Inscripción</a>
+        <a href="index.html#como-llegar">Contacto</a>
       </nav>
     </header>
 
     <main id="contenido" class="course-main">
       <section id="course-content" class="course-content" aria-labelledby="course-title">
         <div class="course-hero">
-          <img id="course-image" class="course-hero__image" src="" alt="">
+          <img id="course-image" class="course-hero__image" alt="" hidden>
           <div class="course-hero__shade"></div>
           <div class="course-hero__content">
             <a class="course-hero__back" href="index.html#cursos">← Oferta de cursos</a>
-            <p class="course-eyebrow">Formación profesional · CFP N°408</p>
+            <p class="course-eyebrow">Formación profesional · CFP N° 408</p>
             <h1 id="course-title">Detalles del curso</h1>
             <p id="course-description" class="course-hero__description"></p>
-            <a class="course-button" href="index.html#inscripcion">Consultar inscripción <span aria-hidden="true">↗</span></a>
+            <p id="course-unavailable-notice" class="course-unavailable-notice" hidden>
+              Este curso no se encuentra disponible para inscripción actualmente.
+            </p>
+            <a id="course-hero-cta" class="course-button" href="index.html#inscripcion">Consultar inscripción <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
@@ -103,17 +112,17 @@
           <span class="course-teacher__mark" aria-hidden="true">408</span>
         </section>
 
-        <div class="course-bottom-cta">
+        <div id="course-bottom-cta" class="course-bottom-cta">
           <div>
             <h2>¿Te interesa este curso?</h2>
-            <p>Consultá los pasos de inscripción y cómo continuar.</p>
+            <p>Conocé los pasos de inscripción y cómo continuar.</p>
           </div>
-          <a class="course-button course-button--light" href="index.html#inscripcion">Ver inscripción</a>
+          <a id="course-bottom-cta-link" class="course-button course-button--light" href="index.html#inscripcion">Ver inscripción</a>
         </div>
       </section>
 
       <section id="course-not-found" class="course-not-found" aria-labelledby="not-found-title" hidden>
-        <p class="course-eyebrow">CFP N°408 · Oferta formativa</p>
+        <p class="course-eyebrow">CFP N° 408 · Oferta formativa</p>
         <h1 id="not-found-title">No encontramos ese curso</h1>
         <p>El enlace puede ser incorrecto o el curso ya no estar disponible en esta página.</p>
         <a class="course-button" href="index.html#cursos">Volver a la oferta de cursos</a>
@@ -121,56 +130,31 @@
     </main>
 
     <footer class="site-footer">
-      <svg class="site-footer__wave" viewBox="0 0 520 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path fill="#E6007E" d="M0 80C45 68 93 38 151 43c48 4 69 30 119 28 51-2 77-37 130-49 43-10 82-2 120 12v46H0V80Z"/>
-      </svg>
-      <svg class="site-footer__wave site-footer__wave--small" viewBox="0 0 520 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path fill="#E6007E" fill-opacity=".72" d="M0 80V43C52 20 104 18 155 31c28 7 52 18 82 20-40 7-79 7-119-2C72 40 37 51 0 80Z"/>
-        <path fill="#00AEEF" fill-opacity=".75" d="M0 59V42c39-16 76-17 112-8 19 5 38 13 59 17-28 3-56 1-84-5C53 38 26 45 0 59Z"/>
-      </svg>
       <div class="site-footer__container">
         <div class="site-footer__main">
           <section class="site-footer__institution" aria-labelledby="site-footer-title">
-            <div class="site-footer__brand">
-              <img class="site-footer__brand-mark" src="assets/Imagenes%20Cursos%20y%20Logo/logo.png" alt="" aria-hidden="true">
-              <div>
-                <p class="site-footer__eyebrow">Formación profesional</p>
-                <h2 class="site-footer__title" id="site-footer-title">Centro de Formación Profesional N°408</h2>
-              </div>
-            </div>
+            <h2 class="site-footer__title" id="site-footer-title">Centro de Formación Profesional N° 408</h2>
             <address class="site-footer__contact">
-              <p><strong>Sede</strong><span>Lomas de Zamora</span></p>
-              <p class="site-footer__address">
-                <strong>Dirección</strong>
-                <span>Julio Fonrouge 326, Lomas de Zamora</span>
-              </p>
-              <p><strong>Cursos</strong><span>Gratuitos · certificación oficial</span></p>
-              <p><strong>Contacto</strong><a href="mailto:cfp408@abc.gob.ar">cfp408@abc.gob.ar</a></p>
+              <p>Julio Fonrouge 326, Lomas de Zamora</p>
+              <p><a href="mailto:cfp408@abc.gob.ar">cfp408@abc.gob.ar</a></p>
             </address>
           </section>
           <nav class="site-footer__navigation" aria-labelledby="site-footer-navigation-title">
             <h2 class="site-footer__heading" id="site-footer-navigation-title">Navegación</h2>
             <ul class="site-footer__link-list">
-              <li><a href="index.html#cursos">Cursos disponibles</a></li>
-              <li><a href="index.html#institucional">Equipo institucional</a></li>
-              <li><a href="index.html#testimonios">Testimonios de egresados</a></li>
-              <li><a href="index.html#inscripcion">Proceso de inscripción</a></li>
-              <li><a href="index.html#como-llegar">Cómo llegar y contacto</a></li>
+              <li><a href="index.html#cursos">Cursos</a></li>
+              <li><a href="index.html#institucional">Institucional</a></li>
+              <li><a href="index.html#testimonios">Testimonios</a></li>
+              <li><a href="index.html#inscripcion">Inscripción</a></li>
+              <li><a href="index.html#como-llegar">Contacto</a></li>
             </ul>
           </nav>
           <section class="site-footer__social" aria-labelledby="site-footer-social-title">
-            <h2 class="site-footer__heading" id="site-footer-social-title">Encontranos en redes</h2>
+            <h2 class="site-footer__heading" id="site-footer-social-title">Redes</h2>
             <ul class="site-footer__social-list">
               <li>
-                <a class="site-footer__social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Facebook del CFP 408">
-                  <svg class="site-footer__social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                    <path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/>
-                  </svg>
-                  <span>Facebook</span>
-                </a>
-              </li>
-              <li>
-                <a class="site-footer__social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram del CFP 408">
+                <!-- TODO: reemplazar con URL oficial de Instagram del CFP N° 408 -->
+                <a class="site-footer__social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram del CFP N° 408">
                   <svg class="site-footer__social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                     <rect x="3.5" y="3.5" width="17" height="17" rx="5"/>
                     <circle cx="12" cy="12" r="4"/>
@@ -179,8 +163,44 @@
                   <span>Instagram</span>
                 </a>
               </li>
+              <li>
+                <!-- TODO: reemplazar con URL oficial de Facebook del CFP N° 408 -->
+                <a class="site-footer__social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Facebook del CFP N° 408">
+                  <svg class="site-footer__social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/>
+                  </svg>
+                  <span>Facebook</span>
+                </a>
+              </li>
             </ul>
           </section>
+        </div>
+
+        <div class="site-footer__bottom">
+          <div class="site-footer__logos">
+            <img
+              class="site-footer__logo"
+              src="assets/logo.png"
+              alt="Logo del Centro de Formación Profesional N° 408"
+              width="120"
+              height="120"
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="site-footer__logo-divider" aria-hidden="true"></span>
+            <img
+              class="site-footer__logo site-footer__logo--fgb"
+              src="assets/logo-fgb.svg"
+              alt="Logo de la Federación Gráfica Bonaerense"
+              width="120"
+              height="48"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+          <p class="site-footer__credits">
+            Centro de Formación Profesional N° 408 · Federación Gráfica Bonaerense
+          </p>
         </div>
       </div>
     </footer>
